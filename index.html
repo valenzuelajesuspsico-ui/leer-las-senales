@@ -14,6 +14,20 @@
 .aviso-seg p{margin:0 0 8px;font-size:15px;line-height:1.5;color:#3A2A26;max-width:46em}
 .aviso-seg p:last-child{margin-bottom:0}
 .aviso-seg b{color:#8E2F22}
+.aviso-ref{margin:0 44px 10px;padding:16px 20px 14px;border:1.5px solid var(--line);border-left:6px solid var(--mostaza);border-radius:12px;background:#fff}
+.ar-tit{margin:0 0 8px!important;font-family:var(--display);font-weight:700;font-size:19px;color:var(--navy)}
+.aviso-ref p{margin:0 0 9px;font-size:15px;line-height:1.55;max-width:46em}
+.aviso-ref p:last-child{margin-bottom:0}
+.ar-lead{font-size:15.5px!important;margin-bottom:12px!important}
+.ar-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.ar-q{background:#F6F1F6;background:color-mix(in srgb,var(--mostaza) 9%,#fff);border-radius:10px;padding:11px 14px 12px}
+.ar-q b{display:block;color:var(--acento-t,var(--mostaza));font-size:15.5px;line-height:1.3;margin-bottom:4px}
+.ar-q span{display:block;font-size:14px;line-height:1.45;color:var(--ink)}
+.ar-cierre{border-top:1.5px solid var(--line);padding-top:10px;font-size:14.5px!important;font-style:italic}
+@media (max-width:720px){.ar-grid{grid-template-columns:1fr;gap:8px}}
+@media print{.ar-grid{gap:4px;margin-bottom:4px}.ar-q{padding:4px 8px}.ar-q b{font-size:10.5px;margin:0}.ar-q span{font-size:10px}.ar-cierre{padding-top:3px}}
+@media (max-width:720px){.aviso-ref{margin:0 14px 10px;padding:14px 16px 12px}.aviso-ref p{font-size:14.5px}.ar-tit{font-size:17.5px}}
+@media print{.aviso-ref{margin:0 22px 6px;padding:6px 10px}.aviso-ref p{font-size:10.5px;margin-bottom:3px}.ar-tit{font-size:12px}}
 .retiro{margin-top:16px;padding:12px 16px;border-radius:12px;border:1.5px dashed var(--line);background:#fff}
 .retiro-tit{font-weight:700;color:var(--navy);margin:0 0 4px!important}
 .retiro p{font-size:14.5px;margin:0}
@@ -48,7 +62,7 @@ button{font-family:inherit}
 /* Apertura: título + lateral tintado, sin hueco entre ambos */
 .apertura{display:grid;grid-template-columns:1.6fr 1fr}
 .ap-tit{padding:40px 36px 26px 44px}
-.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mostaza);margin:0 0 14px}
+.overline{font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin:0 0 14px}
 h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;letter-spacing:-.03em;color:var(--navy);margin:0 0 16px}
 .sub{font-size:17px;color:var(--muted);margin:0 0 18px;max-width:34em}
 .ilustracion{display:block;width:100%;height:auto;margin-top:6px}
@@ -66,14 +80,14 @@ h1{font-family:var(--display);font-weight:800;font-size:64px;line-height:.98;let
 .marco-txt p{margin:0 0 12px;font-size:14.5px;line-height:1.55;break-inside:avoid}
 .caso{margin-top:8px;display:flex;gap:14px;align-items:flex-start;background:var(--tint-2);border-left:3px solid var(--mostaza);padding:12px 16px}
 .caso p{margin:0;font-size:14.5px}
-.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza);padding-top:2px}
+.tag{flex:none;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));padding-top:2px}
 
 /* Pasos */
 .paso{display:grid;grid-template-columns:128px 1fr;border-top:1px solid var(--line-soft)}
 .margen{position:relative;padding:30px 0 0 44px}
 .margen::after{content:"";position:absolute;left:62px;top:96px;bottom:-30px;border-left:2px dotted var(--line)}
 .paso:last-of-type .margen::after{display:none}
-.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.num{display:block;font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .rotulo{display:block;margin-top:8px;font-weight:700;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);max-width:80px;line-height:1.25;position:relative;z-index:1;background:#fff;padding-bottom:6px}
 .cuerpo{padding:30px 44px 30px 6px;min-width:0}
 h2{font-family:var(--display);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.02em;color:var(--navy);margin:2px 0 10px}
@@ -151,7 +165,7 @@ body.sin-ejemplos .ejemplo,body.sin-ejemplos .caso{display:none}
 #soloProducto{display:none}
 .bosq-ajustes{display:none;margin:4px 0 10px;background:var(--tint-2);border-radius:8px;padding:12px 16px 8px}
 .bosq-ajustes.on{display:block}
-.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.bosq-ajustes .aj-tit{margin:0 0 6px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .bosq-ajustes ul{margin:0;padding-left:18px}
 .bosq-ajustes li{font-size:14px;color:#3A4160;margin:0 0 6px}
 [hidden]{display:none!important}
@@ -165,7 +179,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .opcion--rec{border:2px solid var(--navy)}
 .op-tag{position:absolute;top:-11px;left:16px;background:var(--mostaza);color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:4px}
 .op-top{display:flex;align-items:baseline;gap:8px}
-.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--mostaza);letter-spacing:-.04em}
+.op-num{font-family:var(--display);font-weight:800;font-size:54px;line-height:1;color:var(--acento-t,var(--mostaza));letter-spacing:-.04em}
 .op-unidad{font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--navy)}
 .op-nombre{font-family:var(--display);font-weight:700;font-size:27px;line-height:1.1;color:var(--navy);letter-spacing:-.02em;margin-top:6px}
 .op-tiempo{font-size:13.5px;font-weight:700;color:var(--muted)}
@@ -180,7 +194,7 @@ body.en-selector .tb-acciones,body.en-selector .tb-estado{display:none}
 .sel-guia-movil h4{font-family:var(--display);font-weight:700;font-size:15px;color:var(--navy);margin:14px 0 2px}
 .sel-guia-movil p{font-size:14.5px;color:var(--muted);margin:0}
 .entrada{padding:26px 44px 24px;border-top:1px solid var(--line-soft)}
-.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza)}
+.entrada-tit{margin:0 0 8px;font-weight:700;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .entrada p.lead{font-family:var(--display);font-weight:500;font-size:21px;line-height:1.35;letter-spacing:-.01em;color:var(--navy);margin:0 0 12px;max-width:36em}
 .entrada p{font-size:16px;margin:0 0 10px;max-width:42em}
 .entrada p:last-child{margin-bottom:0}
@@ -226,7 +240,7 @@ body.breve .ap-tit{padding-bottom:30px}
   .margen::after{display:none}
   .num{font-size:40px}
   .rotulo{max-width:none;margin-top:0}
-  .cuerpo{padding:6px 20px 24px}
+  .cuerpo,body.breve .cuerpo{padding:6px 20px 24px}
   h2{font-size:26px}
   .dos{grid-template-columns:1fr}
   .escala-btns{grid-template-columns:repeat(6,1fr);gap:6px}
@@ -349,6 +363,45 @@ body.breve .ap-tit{padding-bottom:30px}
   .chip[aria-pressed="true"]::before{content:"● "}
 }
 
+.barra-fija{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));pointer-events:none}
+.barra-fija > *{pointer-events:auto}
+.ayuda-fija{font:700 14px/1.2 var(--body);background:#fff;color:#8E2F22;border:2px solid #B5452F;border-radius:999px;padding:11px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.14)}
+.ayuda-fija:focus-visible,.np-btn:focus-visible,.tel:focus-visible{outline:3px solid #8E2F22;outline-offset:2px}
+.nav-pasos{flex:1;display:flex;align-items:center;gap:8px;min-width:0}
+.nav-pasos[hidden]{display:none}
+.np-btn{font:700 15px/1.2 var(--body);min-height:44px;padding:10px 14px;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.np-btn--sig{background:var(--navy);color:#fff}
+.np-btn[disabled]{opacity:.35;cursor:default}
+.np-cuenta{font:700 13.5px/1.2 var(--body);color:var(--ink);white-space:nowrap}
+body.uno .barra-fija{background:#fff;border-top:1.5px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.07)}
+body.uno .ayuda-fija{box-shadow:none;padding:9px 12px;font-size:13px}
+html .sheet{margin-bottom:84px}
+.dlg-fondo{position:fixed;inset:0;z-index:60;background:rgba(15,20,30,.55);display:flex;align-items:center;justify-content:center;padding:18px}
+.dlg-fondo[hidden]{display:none}
+.dlg{background:#fff;color:#1D2230;max-width:460px;width:100%;border-radius:16px;padding:22px 22px 20px;max-height:92vh;overflow:auto}
+.dlg h2{margin:0 0 8px;font-size:24px}
+.dlg p{margin:0 0 12px;font-size:15.5px;line-height:1.5}
+.dlg-nota{font-size:14.5px!important}
+.tel-lista{display:grid;gap:8px;margin:0 0 14px}
+.tel{display:flex;flex-direction:column;gap:2px;text-decoration:none;border:2px solid #C9B2AC;border-radius:12px;padding:11px 14px;color:#1D2230;background:#fff}
+.tel b{font-size:18px;color:#8E2F22}
+.tel span{font-size:14px;line-height:1.35}
+.tel--911{background:#8E2F22;border-color:#8E2F22;color:#fff}.tel--911 b{color:#fff}
+.pausa{display:none;margin:12px 0;border:2px solid #B5452F;border-radius:14px;background:#fff;padding:16px 18px;color:#1D2230}
+.pausa.on{display:block}
+.pausa{scroll-margin-top:120px}
+.pausa h3{margin:0 0 8px;font-size:19px;line-height:1.25;color:#8E2F22}
+.pausa p{margin:0 0 10px;font-size:15.5px;line-height:1.5;max-width:44em}
+.pausa .tel-lista{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.pausa-msj{border:1.5px dashed #B5452F;border-radius:10px;padding:10px 14px;font-weight:700}
+.pausa-acc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px!important}
+.pausa-acc .btn{text-decoration:none;display:inline-flex;align-items:center}
+.aviso-ios{margin:0 44px 10px;font-size:14px;line-height:1.45;color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:9px 14px;background:#fff}
+@media (max-width:720px){.aviso-ios{margin:0 14px 10px}}
+@media screen{body.uno #hoja > .fuera{display:none!important}}
+@media screen and (max-width:720px){body.en-medio .tb-acciones .tb-btn:not(#btnModo){display:none}}
+@media print{.barra-fija,.dlg-fondo,.pausa,.aviso-ios{display:none!important}html .sheet{margin-bottom:0}}
+
 .tabs{display:flex;gap:6px;flex-wrap:wrap;padding:14px 44px;border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);background:#fff;position:sticky;top:52px;z-index:10}
 .tab{border:1.5px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:8px 14px;font:700 14.5px var(--body);cursor:pointer}
 .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
@@ -358,7 +411,7 @@ body.breve .ap-tit{padding-bottom:30px}
 .panel h3{font-family:var(--display);font-weight:700;font-size:21px;color:var(--navy);margin:26px 0 8px;letter-spacing:-.01em}
 .panel p{max-width:46em}
 .ent-intro{color:var(--muted);font-size:15.5px}
-.sub-grupo{margin:10px 0 0;font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mostaza)}
+.sub-grupo{margin:10px 0 0;font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--acento-t,var(--mostaza))}
 .chip--tipo{border-left:6px solid var(--c)}
 .chip--tipo[aria-pressed="true"]{background:var(--c);border-color:var(--c)}
 .escala-5{grid-template-columns:repeat(5,1fr)!important}
@@ -389,7 +442,7 @@ body.breve .ap-tit{padding-bottom:30px}
 .t-card p{font-size:14px;margin:0 0 8px}
 .t-tit{font-family:var(--display);font-weight:700;font-size:18px!important;color:var(--navy)}
 .t-ej{background:var(--tint-2);border-left:3px solid var(--mostaza);padding:8px 12px;font-size:14px;color:#3A4160}
-.t-ej span{display:block;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mostaza);margin-bottom:2px}
+.t-ej span{display:block;font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acento-t,var(--mostaza));margin-bottom:2px}
 .qa-card{border:1.5px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0;max-width:48em}
 .qa-tit{font-family:var(--display);font-weight:700;font-size:18px;color:var(--navy);margin:0 0 4px}
 .qa-badges{margin:0 0 6px}
@@ -495,6 +548,19 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
 .ap-lat{grid-template-rows:auto 1fr}
 @media (max-width:720px){.ap-lat{grid-template-rows:none}}
 @media (max-width:720px){.urgente,.importante{padding:10px 14px}}
+
+:root{--acento-t:#8A5605}
+#pausaHijo[hidden]{display:none}
+.ent-t{border:1.5px solid var(--line);border-radius:14px;margin:0 0 10px;background:#fff;max-width:48em}
+.ent-t > summary{cursor:pointer;list-style:none;font-family:var(--display);font-weight:800;font-size:18px;line-height:1.3;color:var(--navy);padding:14px 44px 14px 18px;position:relative}
+.ent-t > summary::-webkit-details-marker{display:none}
+.ent-t > summary::after{content:"+";position:absolute;right:18px;top:10px;font-size:24px;font-weight:700}
+.ent-t[open] > summary::after{content:"–"}
+.ent-t > summary:focus-visible{outline:3px solid var(--navy-2);outline-offset:2px;border-radius:14px}
+.ent-c{padding:0 18px 14px}
+.ent-c .urgente{max-width:none}
+#buscar-ayuda > summary{color:#8E2F22}
+.importante{margin-bottom:14px}
 </style>
 </head>
 <body class="senales">
@@ -549,15 +615,24 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
   <div class="acciones"><button type="button" class="btn btn--ghost" id="btnDiaTranquilo">Hoy fue un día tranquilo</button>
     <span class="aviso" id="avisoDia" aria-live="polite"></span></div>
 </div>
+<div class="pausa on" id="pausaHijo" role="alert" hidden>
+  <h3>Si habló de morirse o de hacerse daño, eso va primero</h3>
+  <p>Tómalo en serio, aunque lo haya dicho con enojo o parezca una frase. No le dejes sin compañía, escúchale sin regañarle y pregúntale directamente si está pensando en hacerse daño. Preguntar no le da la idea.</p>
+  <p>Aleja de su alcance medicinas, objetos con filo, armas y sustancias peligrosas, y llama hoy mismo:</p>
+  <div class="tel-lista"><a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida, gratis y a cualquier hora</span></a>
+  <a class="tel tel--911" href="tel:911"><b>911</b><span>Si el peligro es inmediato</span></a></div>
+  <p>Avísale también a su terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero a estos números. El registro quedó guardado con esta señal.</p>
+  <p class="pausa-acc"><button type="button" class="btn btn--ghost" id="pausaCerrar">Entendido</button></p>
+</div>
 <form class="registro" id="formMomento" autocomplete="off" onsubmit="return false">
   <div class="bloque">
     <p class="preg">¿Cuándo pasó?</p>
-    <input type="datetime-local" class="linea" id="mFecha">
+    <input type="datetime-local" class="linea" id="mFecha" aria-label="¿Cuándo pasó?">
     <p class="preg">¿Qué tipo de momento fue?</p>
     <div class="chips chips--tipos" data-campo="tipo"><button type="button" class="chip chip--tipo" data-v="crisis" aria-pressed="false" style="--c:#B5452F">Crisis por saturación</button><button type="button" class="chip chip--tipo" data-v="apagado" aria-pressed="false" style="--c:#3B6EA8">Se apagó o se aisló</button><button type="button" class="chip chip--tipo" data-v="espacio" aria-pressed="false" style="--c:#6A8FC7">Necesitó espacio para calmarse</button><button type="button" class="chip chip--tipo" data-v="enojo" aria-pressed="false" style="--c:#C27C0E">Enojo por algo que quería</button><button type="button" class="chip chip--tipo" data-v="nuevo" aria-pressed="false" style="--c:#2E7D63">Actividad nueva o cambio</button><button type="button" class="chip chip--tipo" data-v="tranquilo" aria-pressed="false" style="--c:#8AA39A">Momento tranquilo o un logro</button></div>
     <p class="ayuda">¿Dudas entre una crisis y un berrinche? <button type="button" class="enlace" data-ir="entender">Mira las diferencias</button>. También vale anotar los momentos tranquilos: enseñan qué sí funciona.</p>
     <p class="preg">¿Hubo riesgo o alguien se lastimó?</p>
-    <div class="chips " data-campo="riesgo" data-multi="1"><button type="button" class="chip" data-v="No hubo riesgo" data-solo="1" aria-pressed="false">No hubo riesgo</button><button type="button" class="chip" data-v="Se lastimó" aria-pressed="false">Se lastimó</button><button type="button" class="chip" data-v="Lastimó a alguien" aria-pressed="false">Lastimó a alguien</button><button type="button" class="chip" data-v="Rompió cosas" aria-pressed="false">Rompió cosas</button><button type="button" class="chip" data-v="Se puso en peligro" aria-pressed="false">Se puso en peligro</button></div>
+    <div class="chips " data-campo="riesgo" data-multi="1"><button type="button" class="chip" data-v="No hubo riesgo" data-solo="1" aria-pressed="false">No hubo riesgo</button><button type="button" class="chip" data-v="Habló de morirse o de hacerse daño" aria-pressed="false">Habló de morirse o de hacerse daño</button><button type="button" class="chip" data-v="Se lastimó" aria-pressed="false">Se lastimó</button><button type="button" class="chip" data-v="Lastimó a alguien" aria-pressed="false">Lastimó a alguien</button><button type="button" class="chip" data-v="Rompió cosas" aria-pressed="false">Rompió cosas</button><button type="button" class="chip" data-v="Se puso en peligro" aria-pressed="false">Se puso en peligro</button></div>
     <div class="alerta" id="avisoRiesgo" hidden><p><b>Si alguien se lastimó y necesita atención, o el peligro sigue, llama al 911 o ve a urgencias.</b> El registro puede esperar. <button type="button" class="enlace" data-ir="entender" data-ancla="buscar-ayuda">Ver cuándo buscar ayuda</button></p></div>
     <p class="preg">¿Cómo durmió la noche anterior?</p>
     <div class="chips " data-campo="sueno"><button type="button" class="chip" data-v="Bien" aria-pressed="false">Bien</button><button type="button" class="chip" data-v="Menos de lo usual" aria-pressed="false">Menos de lo usual</button><button type="button" class="chip" data-v="Se despertó varias veces" aria-pressed="false">Se despertó varias veces</button><button type="button" class="chip" data-v="Se durmió muy tarde" aria-pressed="false">Se durmió muy tarde</button><button type="button" class="chip" data-v="No lo sé" aria-pressed="false">No lo sé</button></div>
@@ -620,9 +695,9 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
   <p class="ent-intro">Llénalo cada mañana, sobre la noche anterior, durante unas dos semanas. Es lo que piden las guías antes de armar un plan de sueño con su terapeuta o pediatra.</p>
   <div class="bloque">
     <div class="dos-col">
-      <div><p class="preg">Noche del</p><input type="date" class="linea" id="nFecha"></div>
-      <div><p class="preg">Se durmió a las</p><input type="time" class="linea" id="nDormir"></div>
-      <div><p class="preg">Despertó a las</p><input type="time" class="linea" id="nDespertar"></div>
+      <div><p class="preg">Noche del</p><input type="date" class="linea" id="nFecha" aria-label="Noche del"></div>
+      <div><p class="preg">Se durmió a las</p><input type="time" class="linea" id="nDormir" aria-label="Se durmió a las"></div>
+      <div><p class="preg">Despertó a las</p><input type="time" class="linea" id="nDespertar" aria-label="Despertó a las"></div>
     </div>
     <p class="preg">¿Se despertó en la noche?</p>
     <div class="chips " data-campo="despertares"><button type="button" class="chip" data-v="No" aria-pressed="false">No</button><button type="button" class="chip" data-v="1 vez" aria-pressed="false">1 vez</button><button type="button" class="chip" data-v="Varias veces" aria-pressed="false">Varias veces</button></div>
@@ -651,7 +726,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     </ul>
   </div>
 
-  <h3 id="buscar-ayuda">Cuándo buscar ayuda de inmediato</h3>
+  <details class="ent-t" id="buscar-ayuda"><summary>Cuándo buscar ayuda de inmediato</summary><div class="ent-c">
   <div class="urgente">
     <p class="urg-tit">Llama al 911 o ve a urgencias si:</p>
     <ul>
@@ -669,9 +744,8 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
       <li>Se lastima a sí mismo seguido, aunque no deje heridas.</li>
       <li>Cambió algún medicamento y notas cambios importantes.</li>
     </ul>
-  </div>
-
-  <h3>Tres cosas que pueden verse parecidas</h3>
+  </div></div></details>
+  <details class="ent-t"><summary>Tres cosas que pueden verse parecidas</summary><div class="ent-c">
   <p class="ent-intro">Desde fuera, una crisis por saturación y un berrinche pueden parecer iguales. No lo son, y lo que ayuda es distinto. Distinguirlos es la primera razón para registrar.</p>
   <div class="tres">
     <div class="t-card t-crisis">
@@ -697,33 +771,27 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
       <p class="t-ojo"><b>Ojo.</b> En muchos niños autistas, un «no» o tener que dejar algo que le gusta puede saturar. Si el enojo sube en vez de bajar con calma y un límite claro, o si dudas, trátalo como una crisis: no se pierde nada por bajar estímulos y dar tiempo.</p>
     </div>
   </div>
-  <p class="nota">En la vida real no siempre es fácil distinguirlos, y un enojo puede convertirse en saturación. Cuando dudes, cuida primero la seguridad y baja los estímulos; ya habrá tiempo de entender qué pasó.</p>
-
-  <h3>Antes de la crisis: las señales</h3>
+  <p class="nota">En la vida real no siempre es fácil distinguirlos, y un enojo puede convertirse en saturación. Cuando dudes, cuida primero la seguridad y baja los estímulos; ya habrá tiempo de entender qué pasó.</p></div></details>
+  <details class="ent-t"><summary>Antes de la crisis: las señales</summary><div class="ent-c">
   <p>Muchas crisis avisan. Antes del desborde suele haber una etapa de inquietud: se tapa los oídos, se mueve o se balancea más, repite preguntas, habla menos, se pone irritable o se queda inmóvil. En esa etapa todavía se puede prevenir: quitar lo que molesta, ofrecer un lugar tranquilo, distraer con algo que le guste y mantener la calma (National Autistic Society, s. f.).</p>
-  <p class="t-ej"><span>Ejemplo</span>En una comida familiar empieza a repetir «¿ya nos vamos?» y a mecerse en la silla. Le invitan a salir al patio diez minutos. Vuelve más tranquilo y la comida sigue.</p>
-
-  <h3>Cuando necesita espacio</h3>
+  <p class="t-ej"><span>Ejemplo</span>En una comida familiar empieza a repetir «¿ya nos vamos?» y a mecerse en la silla. Le invitan a salir al patio diez minutos. Vuelve más tranquilo y la comida sigue.</p></div></details>
+  <details class="ent-t"><summary>Cuando necesita espacio</summary><div class="ent-c">
   <p>Después de mucho estímulo, o después de una crisis, el cuerpo tarda en volver a la calma. Darle espacio no es premiarle ni dejarle sin apoyo: es permitir que se recupere. Ayuda tener un lugar tranquilo conocido, con poca luz y pocas cosas, y esperar a que esté en calma para hablar de lo que pasó.</p>
-  <p class="t-ej"><span>Ejemplo</span>Al llegar de la escuela se va directo a su rincón con audífonos durante media hora. Si en ese rato le preguntan cómo le fue, se altera; si le dejan descansar, después platica.</p>
-
-  <h3>El sueño y el día siguiente</h3>
+  <p class="t-ej"><span>Ejemplo</span>Al llegar de la escuela se va directo a su rincón con audífonos durante media hora. Si en ese rato le preguntan cómo le fue, se altera; si le dejan descansar, después platica.</p></div></details>
+  <details class="ent-t"><summary>El sueño y el día siguiente</summary><div class="ent-c">
   <p>Los problemas de sueño son frecuentes en el autismo, y se relacionan con más irritabilidad, agresividad y dificultad para concentrarse durante el día (Mazurek y Sohl, 2016). Por eso el registro pregunta cómo durmió la noche anterior.</p>
   <p>Las guías recomiendan empezar por hábitos y estrategias conductuales: horario fijo, una rutina predecible antes de dormir y un cuarto tranquilo y oscuro (Academia Americana de Neurología; Williams Buckley et al., 2020). También recomiendan llevar un diario de sueño de unas dos semanas antes de armar un plan con su terapeuta o pediatra (NICE, 2013). La melatonina u otros medicamentos se consideran solo con indicación médica y cuando lo anterior no ha sido suficiente.</p>
-  <p class="t-ej"><span>Ejemplo</span>En el diario se ve que los días después de dormirse pasada la medianoche hay más crisis por la tarde. Con su terapeuta deciden adelantar la rutina de dormir media hora cada semana.</p>
-
-  <h3>Lo nuevo y los cambios</h3>
+  <p class="t-ej"><span>Ejemplo</span>En el diario se ve que los días después de dormirse pasada la medianoche hay más crisis por la tarde. Con su terapeuta deciden adelantar la rutina de dormir media hora cada semana.</p></div></details>
+  <details class="ent-t"><summary>Lo nuevo y los cambios</summary><div class="ent-c">
   <p>Para muchas niñas, niños y adolescentes autistas, lo impredecible cuesta mucho. Las guías piden revisar si falta estructura o previsibilidad cuando aparecen conductas difíciles (NICE, 2013). Ayuda anticipar con tiempo, mostrar con imágenes lo que va a pasar, contar una historia corta sobre la nueva situación, usar «primero esto, después aquello» y practicar por pasos (Hume et al., 2021).</p>
-  <p class="t-ej"><span>Ejemplo</span>Antes de su primera visita al dentista le enseñan fotos del consultorio, leen juntos una historia de dos páginas sobre qué va a pasar y le explican: «primero el dentista revisa tus dientes, después vamos al parque».</p>
-
-  <h3>Con adolescentes</h3>
+  <p class="t-ej"><span>Ejemplo</span>Antes de su primera visita al dentista le enseñan fotos del consultorio, leen juntos una historia de dos páginas sobre qué va a pasar y le explican: «primero el dentista revisa tus dientes, después vamos al parque».</p></div></details>
+  <details class="ent-t"><summary>Con adolescentes</summary><div class="ent-c">
   <p>Si tu hijo o hija es adolescente, platícale que llevas este registro y para qué sirve. Registrar a escondidas puede sentirse como vigilancia y dañar la confianza. Pregúntale si quiere agregar su versión en «Su voz»: lo que vive por dentro no siempre se ve desde fuera.</p>
-  <p>En la adolescencia es frecuente contenerse todo el día en la escuela y derrumbarse al llegar a casa, o quedarse sin energía durante días o semanas por el esfuerzo constante de adaptarse. Si notas algo así, coméntalo en la consulta.</p>
-
-  <h3>Por qué sirve registrar</h3>
+  <p>En la adolescencia es frecuente contenerse todo el día en la escuela y derrumbarse al llegar a casa, o quedarse sin energía durante días o semanas por el esfuerzo constante de adaptarse. Si notas algo así, coméntalo en la consulta.</p></div></details>
+  <details class="ent-t"><summary>Por qué sirve registrar</summary><div class="ent-c">
   <p>Ante conductas difíciles, la guía NICE recomienda como primer paso una intervención basada en una evaluación funcional: entender qué las desencadena, en qué patrones aparecen, qué necesidad cubren y qué pasa después (NICE, 2013). Este registro no es esa evaluación; la hace su terapeuta. Lo que tú observas es la parte que solo la familia puede aportar. La National Autistic Society sugiere justamente llevar un diario de lo que pasó antes, durante y después para encontrar patrones.</p>
-  <p>Los patrones que muestra la herramienta son conteos sencillos: sirven para hacerse preguntas, no para sacar conclusiones por cuenta propia.</p>
-</section>
+  <p>Los patrones que muestra la herramienta son conteos sencillos: sirven para hacerse preguntas, no para sacar conclusiones por cuenta propia.</p></div></details>
+  </section>
 </section>
   <section class="panel" id="p-ayuda" hidden><h2>Qué ayuda, y de dónde viene</h2>
 <section class="qa">
@@ -735,7 +803,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     <p><span class="badge badge--bp">Consenso clínico</span> Se apoya en la experiencia de profesionales y familias más que en estudios.</p>
   </div>
   <p class="nota">Estas etiquetas dicen qué tan firme es la recomendación, no qué tan sólidos son los estudios: incluso una recomendación firme puede apoyarse en pocos estudios. Las guías son del Reino Unido y de Estados Unidos (2013 a 2021); con su terapeuta puedes ver qué aplica a tu familia.</p>
-<div class="qa-card"><p class="qa-tit">Buscar qué hay detrás de la conducta</p><p class="qa-badges"><span class="badge badge--fuerte">Recomendación firme · NICE</span></p><p>Ante conductas difíciles, el primer paso recomendado es una intervención basada en entender qué las desencadena, qué necesidad cubren y qué pasa después. Este registro no es esa evaluación: la hace su terapeuta, y lo que tú observas es la parte que solo la familia puede aportar.</p><p class="t-ej"><span>Ejemplo</span>Al revisar dos semanas de registros, se ve que casi todas las crisis ocurren al pasar de la tableta a la cena. El plan se enfoca en esa transición.</p></div><div class="qa-card"><p class="qa-tit">Dar estructura y previsibilidad</p><p class="qa-badges"><span class="badge badge--cond">Recomendada · NICE</span></p><p>Las guías piden revisar si falta estructura o previsibilidad y ajustar la rutina para reducir lo inesperado: horarios estables y avisos antes de cada cambio.</p></div><div class="qa-card"><p class="qa-tit">Adaptar el ambiente sensorial</p><p class="qa-badges"><span class="badge badge--bp">Consenso clínico · SIGN y NICE</span></p><p>Bajar ruido y luces, cuidar texturas de ropa y ofrecer un lugar tranquilo. Las guías lo mencionan como algo que puede ayudar y que se ajusta a cada niña, niño o adolescente.</p><p class="t-ej"><span>Ejemplo</span>Usar audífonos con cancelación de ruido en lugares concurridos y cortar las etiquetas de la ropa.</p></div><div class="qa-card"><p class="qa-tit">Apoyos visuales</p><p class="qa-badges"><span class="badge badge--cond">Condicional · SIGN</span><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Imágenes, agendas u objetos que muestran qué va a pasar y en qué orden. Hacen visible lo que con palabras se pierde.</p><p class="t-ej"><span>Ejemplo</span>Una tira con cuatro fotos en el refrigerador: bañarse, cenar, cuento, dormir.</p></div><div class="qa-card"><p class="qa-tit">Anticipar con historias y «primero-después»</p><p class="qa-badges"><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Historias cortas que describen una situación nueva y la estructura «primero esto, después aquello» ayudan a prepararse para lo nuevo.</p></div><div class="qa-card"><p class="qa-tit">Reconocer lo que sí funciona</p><p class="qa-badges"><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Notar y reforzar cuando pide ayuda, avisa que necesita una pausa o usa una estrategia de calma. Lo que se reconoce tiende a repetirse.</p></div><div class="qa-card"><p class="qa-tit">Rutina de sueño antes que medicamentos</p><p class="qa-badges"><span class="badge badge--cond">Nivel B · AAN</span><span class="badge badge--cond">Recomendada · NICE</span></p><p>Horario fijo, rutina predecible antes de dormir y un cuarto tranquilo y oscuro son el primer paso. Un diario de sueño de dos semanas ayuda a armar el plan.</p></div><div class="qa-card"><p class="qa-tit">Melatonina: solo con indicación médica</p><p class="qa-badges"><span class="badge badge--cond">Nivel B · AAN</span><span class="badge badge--cond">Condicional · SIGN</span></p><p>Se considera cuando las estrategias conductuales no han sido suficientes y después de revisar otras causas, siempre indicada y vigilada por su médico.</p></div><div class="qa-card"><p class="qa-tit">Programas para mamás y papás</p><p class="qa-badges"><span class="badge badge--bp">Consenso clínico · SIGN</span><span class="badge badge--ebp">Un ensayo clínico</span></p><p>Los programas de entrenamiento para padres enseñan a prevenir y responder a conductas difíciles. En un ensayo clínico, redujeron estas conductas más que solo dar información (Bearss et al., 2015).</p></div><div class="qa-card"><p class="qa-tit">Durante la crisis: seguridad, menos palabras y tiempo</p><p class="qa-badges"><span class="badge badge--bp">Consenso de organizaciones de autismo</span></p><p>No juzgar, hacer espacio, bajar luces y ruido, hablar poco y con calma, y esperar a que se recupere. Preguntar cómo está, sabiendo que la respuesta puede tardar.</p></div><div class="qa-card"><p class="qa-tit">Lo que conviene evitar</p><p class="qa-badges"><span class="badge badge--bp">NICE y consenso clínico</span></p><p>Ceder ante un enojo por algo que quería puede enseñar, sin querer, que enojarse funciona. Regañar o castigar durante una crisis por saturación no ayuda: en ese momento no puede controlarlo. Por eso, en «Patrones», ceder, regañar o pedirle que se calme no se cuentan como estrategias que ayudan, aunque hayan parado el momento.</p></div></section></section>
+<div class="qa-card"><p class="qa-tit">Buscar qué hay detrás de la conducta</p><p class="qa-badges"><span class="badge badge--fuerte">Recomendación firme · NICE</span></p><p>Ante conductas difíciles, el primer paso recomendado es una intervención basada en entender qué las desencadena, qué necesidad cubren y qué pasa después. Este registro no es esa evaluación: la hace su terapeuta, y lo que tú observas es la parte que solo la familia puede aportar.</p><p class="t-ej"><span>Ejemplo</span>Al revisar dos semanas de registros, se ve que casi todas las crisis ocurren al pasar de la tableta a la cena. El plan se enfoca en esa transición.</p></div><div class="qa-card"><p class="qa-tit">Dar estructura y previsibilidad</p><p class="qa-badges"><span class="badge badge--cond">Recomendada · NICE</span></p><p>Las guías piden revisar si falta estructura o previsibilidad y ajustar la rutina para reducir lo inesperado: horarios estables y avisos antes de cada cambio.</p></div><div class="qa-card"><p class="qa-tit">Adaptar el ambiente sensorial</p><p class="qa-badges"><span class="badge badge--bp">Consenso clínico · SIGN y NICE</span></p><p>Bajar ruido y luces, cuidar texturas de ropa y ofrecer un lugar tranquilo. Las guías lo mencionan como algo que puede ayudar y que se ajusta a cada niña, niño o adolescente.</p><p class="t-ej"><span>Ejemplo</span>Usar audífonos con cancelación de ruido en lugares concurridos y cortar las etiquetas de la ropa.</p></div><div class="qa-card"><p class="qa-tit">Apoyos visuales</p><p class="qa-badges"><span class="badge badge--cond">Condicional · SIGN</span><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Imágenes, agendas u objetos que muestran qué va a pasar y en qué orden. Hacen visible lo que con palabras se pierde.</p><p class="t-ej"><span>Ejemplo</span>Una tira con cuatro fotos en el refrigerador: bañarse, cenar, cuento, dormir.</p></div><div class="qa-card"><p class="qa-tit">Anticipar con historias y «primero-después»</p><p class="qa-badges"><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Historias cortas que describen una situación nueva y la estructura «primero esto, después aquello» ayudan a prepararse para lo nuevo.</p></div><div class="qa-card"><p class="qa-tit">Reconocer lo que sí funciona</p><p class="qa-badges"><span class="badge badge--ebp">Respaldada por estudios</span></p><p>Notar y reforzar cuando pide ayuda, avisa que necesita una pausa o usa una estrategia de calma. Lo que se reconoce tiende a repetirse.</p></div><div class="qa-card"><p class="qa-tit">Rutina de sueño antes que medicamentos</p><p class="qa-badges"><span class="badge badge--cond">Nivel B · AAN</span><span class="badge badge--cond">Recomendada · NICE</span></p><p>Horario fijo, rutina predecible antes de dormir y un cuarto tranquilo y oscuro son el primer paso. Un diario de sueño de dos semanas ayuda a armar el plan.</p></div><div class="qa-card"><p class="qa-tit">Melatonina: solo con indicación médica</p><p class="qa-badges"><span class="badge badge--cond">Nivel B · AAN</span><span class="badge badge--cond">Condicional · SIGN</span></p><p>Se considera cuando las estrategias conductuales no han sido suficientes y después de revisar otras causas, siempre indicada y vigilada por su médico.</p></div><div class="qa-card"><p class="qa-tit">Programas para mamás y papás</p><p class="qa-badges"><span class="badge badge--bp">Consenso clínico · SIGN</span><span class="badge badge--ebp">Un ensayo clínico</span></p><p>Los programas de entrenamiento para padres enseñan a prevenir y responder a conductas difíciles. En un ensayo clínico, redujeron estas conductas más que solo dar información (Bearss et al., 2015).</p></div><div class="qa-card"><p class="qa-tit">Durante la crisis: seguridad, menos palabras y tiempo</p><p class="qa-badges"><span class="badge badge--bp">Consenso de organizaciones de autismo</span></p><p>No juzgar, hacer espacio, bajar luces y ruido, hablar poco y con calma, y esperar a que se recupere. Preguntar cómo está, sabiendo que la respuesta puede tardar.</p></div><div class="qa-card"><p class="qa-tit">Lo que conviene evitar</p><p class="qa-badges"><span class="badge badge--bp">NICE y consenso clínico</span></p><p>Ceder ante un enojo por algo que quería puede enseñar, sin querer, que enojarse funciona. Regañar o castigar durante una crisis por saturación no ayuda: en ese momento no puede controlarlo. En una crisis por saturación, en cambio, darle lo que pide, como salir del lugar o parar la actividad, puede ser justo lo que necesita. Por eso «Patrones» separa las dos cosas.</p></div></section></section>
   <section class="panel" id="p-consulta" hidden><h2>Para la consulta</h2>
     <p class="ent-intro">Un resumen de tus registros para llevar a la consulta o enviárselo a su terapeuta.</p>
     <div class="chips"><button type="button" class="chip" data-periodo="14" aria-pressed="true">Últimos 14 días</button>
@@ -755,10 +823,234 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     </div>
   </section>
   <details class="despl refs" id="refs"><summary><span class="refs-tit">Referencias</span><span class="despl-btn"><span class="ver">Ver referencias (7)</span><span class="ocultar">Ocultar referencias</span></span></summary><ul><li>Williams Buckley, A., Hirtz, D., Oskoui, M., Armstrong, M. J., Batra, A., Bridgemohan, C., et al. (2020). Practice guideline: Treatment for insomnia and disrupted sleep behavior in children and adolescents with autism spectrum disorder. <i>Neurology, 94</i>(9), 392–404. https://doi.org/10.1212/WNL.0000000000009033</li><li>Bearss, K., Johnson, C., Smith, T., Lecavalier, L., Swiezy, N., Aman, M., et al. (2015). Effect of parent training vs parent education on behavioral problems in children with autism spectrum disorder: A randomized clinical trial. <i>JAMA, 313</i>(15), 1524–1533. https://doi.org/10.1001/jama.2015.3150</li><li>Hume, K., Steinbrenner, J. R., Odom, S. L., Morin, K. L., Nowell, S. W., Tomaszewski, B., et al. (2021). Evidence-based practices for children, youth, and young adults with autism: Third generation review. <i>Journal of Autism and Developmental Disorders, 51</i>(11), 4013–4032. https://doi.org/10.1007/s10803-020-04844-2</li><li>Mazurek, M. O. y Sohl, K. (2016). Sleep and behavioral problems in children with autism spectrum disorder. <i>Journal of Autism and Developmental Disorders, 46</i>(6), 1906–1915. https://doi.org/10.1007/s10803-016-2723-7</li><li>National Autistic Society. (s. f.). <i>Meltdowns: A guide for all audiences</i>. https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences</li><li>National Institute for Health and Care Excellence. (2013, actualizada 2021). <i>Autism spectrum disorder in under 19s: Support and management</i> (Clinical guideline CG170). https://www.nice.org.uk/guidance/cg170</li><li>Scottish Intercollegiate Guidelines Network. (2016). <i>Assessment, diagnosis and interventions for autism spectrum disorders</i> (SIGN 145). https://www.sign.ac.uk/assets/sign145.pdf</li></ul></details>
-  <footer class="pie">Material para familias · Jesús Valenzuela, Psicología y Neuropsicología · Tijuana, Baja California. No sustituye la valoración de un profesional de la salud.</footer>
+  <footer class="pie">Jesús Valenzuela, psicoterapeuta · Tijuana, Baja California · Material para familias; no sustituye la valoración de un profesional de la salud.</footer>
 </main>
+
+<div class="barra-fija" id="barraFija">
+  <button type="button" class="ayuda-fija" id="btnAyuda" aria-haspopup="dialog">Ayuda 24 h</button>
+</div>
+<div class="dlg-fondo" id="dlgAyuda" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgTit">
+    <h2 id="dlgTit">Ayuda a cualquier hora</h2>
+    <p>Si tú o alguien cercano está en peligro, o si piensas en hacerte daño, no te quedes a solas con eso.</p>
+    <div class="tel-lista">
+      <a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>
+      <a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida: apoyo emocional y crisis, gratis</span></a>
+      <a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres: violencia, gratis</span></a>
+    </div>
+    <p class="dlg-nota">Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero a uno de estos números.</p>
+    <button type="button" class="btn btn--ghost" id="dlgCerrar">Cerrar</button>
+  </div>
+</div>
+
 <script>
 (function(){
+
+  // ---------- Seguridad (compartida)
+  function normSeg(s){
+    return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\bq\b/g, 'que').replace(/\s+/g, ' ');
+  }
+  var VERBO_RIESGO = '(morir(me|se)?|matarme|matarse|suicidarme|suicidarse|quitarme la vida|quitarse la vida|acabar con mi vida|acabar con su vida|dejar de existir|dejar de vivir|no despertar|hacerme dano|hacerse dano|lastimarme|lastimarse|cortarme|cortarse)';
+  var RIESGO_ALTO = [
+    new RegExp('\\b(quiero|quisiera|prefiero|preferiria|quiere|ganas de|voy a|va a|pienso|pienso en|pensando en|pensado en|planeo|planeando)( [a-z]+){0,2}? ' + VERBO_RIESGO + '\\b'),
+    /\b(ya no|no) (quiero|quiere|tengo ganas de|tiene ganas de|vale la pena)( mas)?( seguir)? (vivir|viviendo|existir|existiendo|estar viv[oa]|estar en este mundo|despertar|la vida)\b/,
+    /\b(me|se) (voy|va|quiero|quiere|puedo|pienso|vamos)( a)? (matar|hacer dano|quitar la vida|suicidar)\b/,
+    /\b(cansad[oa]|hart[oa]|cansancio) de (vivir|la vida|existir|estar viv[oa])\b/,
+    /\bestar muert[oa]\b|\best(oy|uviera) mejor muert[oa]\b|\bmejor muert[oa]\b|\bme quiero matar\b/,
+    /\bojala (ya )?(no (despert|amanec|hubiera nacido|existi)|me (muera|muriera|pase algo|pasara algo))[a-z]*/,
+    /\bno (merezco|deberia|debo) (seguir )?(vivir|viviendo|estar viv[oa]|existir)\b|\bno deberia haber nacido\b/,
+    /\bmejor (no estar|si no estuviera|si me (muero|muriera)|no existir|no haber nacido|me muero)\b/,
+    /\b(ir(me|se)?|salir|fuera) (de|a) (este|otro) mundo\b|\bdescansar para siempre\b|\bdormir(me)? (para siempre|y (ya )?no despertar)\b|\bno despertar(me)?( mas| nunca| manana)\b/,
+    /\bmejor sin mi\b|\bno aguanto( mas)? vivir\b|\bya no quiero nada con la vida\b/,
+    /\bme (corto|estoy cortando|lastimo a proposito|estoy lastimando a proposito)\b/,
+    /\bdespedirme de (ustedes|todos|todas|mi familia|mis hijos|mis papas|este mundo)\b|\bcuando ya no este (aqui|con ustedes|en este mundo)\b/
+  ];
+  var RIESGO_MEDIO = [
+    new RegExp('\\b(pense|pensaba|penso|quise|queria|queriamos|intente|intento|trate|trato|llegue)( [a-z]+){0,3}? ' + VERBO_RIESGO + '\\b'),
+    /\bsuicid[a-z]*\b|\bquitarse la vida\b|\bquitarme la vida\b|\bquiero desaparecer\b|\bya no quiero estar aqui\b/,
+    /\b(soy|he sido|fui|era|siento que soy) (solo |nomas |puro |pura |nada mas )?una? (carga|estorbo)\b/,
+    /\bsentido (a|de) (nada|la vida|vivir|seguir|esto|mi vida)\b|\b(nada|la vida|mi vida|vivir)( ya)? no tiene (sentido|caso)\b|\bnada tiene (sentido|caso)\b|\bpara que (vivo|vivir|sigo|seguir)\b/,
+    /\b(ya )?no quiero seguir( (aqui|asi|mas|adelante|con (nada|esto|la vida)))?$|\b(ya )?no quiero seguir (aqui|asi|mas|adelante|con (nada|esto|la vida))\b/,
+    /\b(acabar|terminar) con (todo|esto de una vez)\b|\bque (ya )?(se )?(acabe|termine) todo\b|\bacabar de una vez\b/,
+    /\bsi (me muero|me muriera|me voy|me fuera|no estuviera|no estoy|desaparezco|desapareciera|yo no existiera)\b.*\b(nadie|todos|mejor|alivio|extran[a-z]*|falta|tranquil[a-z]*)\b|\b(nadie|todos)\b.*\bsi (me muero|me muriera|me voy|me fuera|no estuviera|desaparezco|desapareciera)\b/,
+    /\bme (lastime|corte|hice dano|queme|volvi a (cortar|lastimar))( [a-z]+){0,2} (otra vez|de nuevo|a proposito|anoche|brazos?|piernas?|munecas?)\b|\bestoy (cortandome|lastimandome)\b/,
+    /\bno (puedo|aguanto) (mas )?(con la vida|seguir viviendo|vivir)\b|\bquiero (que )?(me trague la tierra|rendirme)\b/,
+    // Red amplia: cualquier mención de muerte, de no existir o de lastimarse detiene la hoja, y con un toque se puede seguir.
+    /\b(morir(me|se|nos)?|me muera|me muriera|muert[oa] en vida|matar(me|se)|me mato|se mata|suicid[a-z]*|aventarme|tirarme|ahorcarme|existir|no haya manana|cortes|cortarme|hacerme dano|lastimarme)\b/,
+    /\b(la|mi) muerte\b(?! de)|\bpensamientos de muerte\b/,
+    /\b(no veo|sin) (ninguna )?salida\b|\bdesapare(zco|ciera|cer)\b(?! (el|la|los|las|tu|mi) )|\bno (regreso|regresara) .*nunca\b|\bno levantarme (nunca|mas)\b|\b(irme|me voy) y no volver\b|\bno creo llegar a\b/,
+    /\bmi vida no (vale|sirve)\b|\bhaber nacido\b|\bya no soy necesari[oa]\b|\bestando muert[oa]\b|\bdespidiendome\b|\bnadie (notaria|se daria cuenta|lo notaria)\b|\bsi yo no (estuviera|existiera)\b|\b(hacer|hacerme) (algo )?a mi mism[oa]\b|\bme (atropellara|pasara algo)\b|\bsi me (tiro|aviento)\b|\bpastillas por si\b/,
+    /\bni de vivir\b|\b(motivos?|razon(es)?|ganas|fuerzas?) (para|de) (vivir|levantarme|seguir viviendo|estar aqui|seguir aqui)\b|\bpara que vivir\b|\bda igual (si )?(vivo|vivir|morir|lo que me pase)\b|\b(no|ya no) me importa (lo que me pase|vivir|morir)\b/,
+    /\b(dejar|deje) de sufrir\b|\badios para siempre\b|\bcuidense mucho\b|\bhar(ia|e|iamos) un favor\b|\b(si|por si) algo me pasa\b|\bcartas? (para|a) mis (hijos|hijas|papas|padres|familia)\b|\bque me (atropell|pase|mate|parta)[a-z]*\b/,
+    /\bya no voy a estar (aqui|para|con ustedes)\b/, /\bme (voy a|quiero) lastimar\b/
+  ];
+  function riesgoSuicida(s){
+    var t = normSeg(s), i, m;
+    if (!t) return null;
+    for (i = 0; i < RIESGO_ALTO.length; i++){
+      m = t.match(RIESGO_ALTO[i]); if (!m) continue;
+      var sig = t.slice(m.index + m[0].length);
+      if (/^ (de|del|de la) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor)\b/.test(sig)) continue;
+      if (/^ (de|del|de la) (pena|verguenza|coraje|cansancio)\b/.test(sig)) return 'medio';
+      if (/(vivir|viviendo)$/.test(m[0])){ // «no quiero vivir contigo», «en esa casa»: habla de dónde o con quién vivir
+        if (/^ (contigo|con |en |junt|lejos|cerca)/.test(sig)) continue;
+        if (/^ (aqui|ahi|sol[oa])\b/.test(sig)) return 'medio';
+      }
+      return 'alto';
+    }
+    t = t.replace(/\b(morir(me|se)?|me muera|me muriera) (de|del|de la|por) (risa|hambre|sueno|ganas|frio|calor|aburrimiento|amor|verte|contarte)\b/g, '').replace(/\bmatar(me)? (el tiempo|el hambre)\b/g, '');
+    for (i = 0; i < RIESGO_MEDIO.length; i++) if (RIESGO_MEDIO[i].test(t)) return 'medio';
+    return null;
+  }
+
+  // Amenazas, castigos y control: lo que la persona dice que hará o lo que exige.
+  var AGRESION = /\b(pegar(te|le|les)?|golpear(te|lo|la|le|los|las)?|cachete[a-z]+|bofetada|madre[a-z]+|partir(te|le) (la|su)|ahorcar[a-z]*|matar(te|lo|la|los|las)?|lastimar(te|lo|la|los|las)?|hacer(te|le|les) dano|insultar[a-z]*|humillar[a-z]*|gritar(te|le|les)?|castigar[a-z]*|vengar[a-z]*|encerrar[a-z]*|amenazar[a-z]*|perseguir[a-z]*|(te|le|lo|la|les) (pego|mato|golpeo|grito|insulto|castigo|encierro))\b/;
+  var CASTIGO = [
+    /\b(romper|partir)(te|le)? (la|el) (cara|boca|madre|hocico|hueso)\b|\bquitar(te|le|les)? el apellido\b/,
+    /\b(poner|levantar)(te|le)? (una|la) mano( encima)?\b|\bdonde mas te duele\b|\bolvidate de (tus|los) (hijos|ninos)\b|\bte (arrepientas|arrepentiras)\b|\bno vas a salir\b|\ba la calle\b|\bquitar(te|le)? la (manutencion|pension|casa)\b|\ba la carcel\b|\bdestruir (tu|su)\b|\baventar(te|le)? (lo que|algo|un|una)\b/,
+    /\bdar(te|le|les)? una? (buena )?(cachetada|golpiza|leccion|madriza|paliza|bofetada|nalgada|zape|friega)\b|\bjalar(te|le)?( [a-z]+)? (pelo|cabello|grenas|orejas?|brazo)\b/,
+    /\bte (quedas|vas a quedar|quedaras) sin (ver|tus|los|nada|hijos|casa|dinero)\b|\bque (pierdas|pierda) (tu|su|el) (trabajo|casa)\b/,
+    /\b(dejar|dejo) de (hablar|dirigir)(te|le)?\b(?! (mientras|si |cuando))|\bdinero para (la comida|comer|la renta)\b/,
+    /\b(tirar|aventar|sacar|quemar|vender)(te|le)? (tus|sus) cosas\b|\bdesquitar[a-z]*\b|\bhacer(te|le)? (un escandalo|la vida imposible|pagar|sufrir|llorar)\b|\b(vas|va) a pagar(la|lo|las)?\b/,
+    /\b(me las (vas|van) a pagar|te vas a arrepentir|se va a arrepentir|te arrepentiras|ya veras|vas a ver (lo que|quien|como)|ley del hielo|venganza)\b/,
+    /\b(quitar(te|le|les)?|llevarme|alejar(te|lo|la)?( de)?) (a )?(los|las|tus|sus|mis|el|la|tu|su|al) ?(ninos|ninas|hijos|hijas|nino|nina|hijo|hija|bebe)\b|\bno (vas|va) a (volver a )?ver a (los|las|tus|sus|mis|tu|su)\b/,
+    /\b(quitar|esconder|romper|quemar)(te|le|les)? (el|la|los|las|tu|su|tus|sus) (celular|telefono|dinero|llaves|gasto|papeles|documentos|coche|carro|tarjeta|cosas|ropa)\b/,
+    /\bdejar(te|lo|la|los|le)?( [a-z]+)? (sin (dinero|nada|un peso|gasto|casa|comer|ver)|en la calle)\b/,
+    /\b(revisar|checar|espiar|hackear|vigilar)(te|le)? ?(tu|su|el|tus|sus|los)? ?(celular|telefono|whatsapp|mensajes|redes|correo|ubicacion)\b/,
+    /\b(subir|publicar|difundir)(les?)? (tus|sus|las|los) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\b(ensenar|mandar|compartir)(les?)? (tus|sus) (fotos|videos|mensajes|conversaciones|audios|secretos)\b|\bexhibir(te|lo|la)\b/,
+    /\b(contar|decir)(le|les|selo)? a (todos|todo el mundo|tu familia|tu jefe|tu trabajo|su familia|su jefe|su trabajo)\b/,
+    /\b(correr|echar|sacar)(te|lo|la|los)?( [a-z]+)? de (la|mi) casa\b|\bque te (corran|despidan)\b/,
+    /\bno (te|le|les) (voy|vuelvo) a (hablar|dirigir la palabra)\b(?! (mientras|si |cuando|hasta que (te|me|deje|baje)))|\bdejar de hablar(te|le)\b/
+  ];
+  // Estas pueden ser amenaza o no: la hoja se detiene a preguntar, pero deja seguir.
+  var POSIBLE = [
+    /\bte (vas a quedar|quedaras|quedas) sol[oa]\b|\bponer(te)? los cuernos\b|\bbuscar(me)? a otr[oa]\b|\benganarte\b/,
+    /\b(contar|decir)(le|les|selo)? a (tu|su|tus|sus) (mama|papa|jefe|amig[a-z]*|hij[a-z]*|espos[a-z]*|herman[a-z]*)\b/,
+    /\bno (te|le) (voy a )?(dar|doy|dare) (mas )?(dinero|el gasto|permiso)\b|\bbloquear(te)? a tus\b|\bignorar(te|lo|la)\b/,
+    /\bpara que (sufra|sufras|aprenda|aprendas|vea|veas|sienta|sientas|te duela|le duela|entienda|entiendas)\b|\bte (corro|dejo sin|hago lo mismo)\b|\ben tu lugar\b|\bhablar mal de\b|\bmigracion\b|\bcobrar(te)? todo\b/,
+    /\b(vas a (ver|sentir|saber|conocer)|te va a (doler|pesar)|atente a las consecuencias)\b/
+  ];
+  var CONTROL_POSIBLE = [
+    /\bno (salgas|trabajes|platiques|hables|convivas|te juntes) (de noche|con)\b|\bte cambies (de ropa|esa ropa|ese|esa)\b|\bcada vez que (salgas|sales)\b|\bdejes (a tus|la universidad|la carrera|el gimnasio)\b|\bensenes tus\b|\bcada hora\b|\bpara revisarlo\b|\bmensajes de (hombres|mujeres)\b|\bte salgas de (ese|el) grupo\b/,
+    /\bcon quien (estas|sales|hablas|vas|andas|estabas)\b|\bcontest(es|ame) (de inmediato|luego luego|siempre|al momento|rapido|en cuanto)\b/,
+    /\bdejes de (hablarle|seguir|escribirle|ver) a\b|\bno (vayas|vuelvas) a (ir|salir|ver)\b/
+  ];
+  var CONTROL = [
+    /\b(borres|elimines|bloquees|cierres|desinstales|quites)( [a-z]+){0,3} (amig[a-z]*|contact[a-z]*|facebook|instagram|insta|whatsapp|redes|cuenta|tiktok|tinder)\b/,
+    /\bno (vayas|salgas|vayan|hagas planes)( [a-z]+){0,5} sin mi\b|\b(renuncies|renunciar) (a tu|al|a su) trabajo\b|\bno uses (esa|ese|esos|la|el)? ?(falda|ropa|escote|maquillaje|vestido|shorts?|blusa)\b/,
+    /\bmand(es|ame|as) ((una|la|tu) )?(foto|video|ubicacion|captura)[a-z]*( [a-z]+){0,4} (donde|con quien|estas|chat|chats|conversacion[a-z]*)\b/,
+    /\b(dejes de|deje de|ya no|no|nunca mas) (le |les |te )?(ver|veas|vea|hablar|hables|hable|salir|salgas|salga|juntar(te)?|juntes|junte|frecuentar|frecuentes|visitar|visites)( [a-z]+){0,4}? (amig[a-z]*|companer[a-z]*|familia|mama|papa|hermana?|hermano|primos?|primas?|nadie)\b/,
+    /\b(mand[a-z]+|compart[a-z]+|pases?|des|digas)( [a-z]+){0,3} (ubicacion|contrasenas?|clave|password)\b/,
+    /\b(ensenes|muestres|dejes ver|dejes revisar|dejes checar)( [a-z]+){0,2} (celular|telefono|mensajes|whatsapp)\b/,
+    /\b(me pidas|me pida|pedirme|pideme) permiso\b|\bno (te )?(vistas|pongas|maquilles|arregles)\b|\bno salgas (sola|solo|sin mi|sin permiso)\b/,
+    /\bdejes (de trabajar|de estudiar|tu trabajo|la escuela|tu escuela)\b/
+  ];
+  function fraseEn(s, t, m){ // devuelve el trozo como lo escribió la persona
+    var o = String(s).replace(/\s+/g, ' '); return o.length === t.length ? o.substr(m.index, m[0].length).trim() : m[0].trim();
+  }
+  function agresion(s){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < CASTIGO.length; i++){ m = t.match(CASTIGO[i]); if (m) return { tipo: 'castigo', frase: fraseEn(s, t, m) }; }
+    m = t.match(AGRESION);
+    if (m && !/\b(no|sin|nunca|jamas|deja de|dejar de)( [a-z]+){0,3} ?$/.test(t.slice(Math.max(0, m.index - 28), m.index)) && !/^ (el tiempo|el hambre)/.test(t.slice(m.index + m[0].length)))
+      return { tipo: 'castigo', frase: fraseEn(s, t, m) };
+    return null;
+  }
+  function buscaEn(lista, s, tipo){
+    var t = normSeg(s), i, m; if (!t) return null;
+    for (i = 0; i < lista.length; i++){ m = t.match(lista[i]); if (m) return { tipo: tipo, frase: fraseEn(s, t, m) }; }
+    return null;
+  }
+  function posible(s){ return buscaEn(POSIBLE, s, 'posible'); }
+  function controlPosible(s){ return buscaEn(CONTROL_POSIBLE, s, 'posible'); }
+  function control(s){
+    return buscaEn(CONTROL, s, 'control');
+  }
+  var SUFRIDA = [
+    /\bme (pega|pegas|pego|pegaste|pegaba)\b(?! (el sol|la gripa|gripa|un susto|una gripe|mucho en|contra|con (el|la|un|una) |mucho (la|el) ))/,
+    /\bme (jal|agarr|tir|avent|avient|arrastr|sacud)[a-z]+( [a-z]+){0,2} (pelo|cabello|cuello|brazos?|suelo|piso|cama|plato|vaso|cosas?|celular)\b/,
+    /\bme (tiene|tienes|tenia) (amenazad[oa]|encerrad[oa]|vigilad[oa]|checad[oa]|controlad[oa]|prohibid[oa])\b|\bme (sigue|sigues|persigue|persigues|vigila|vigilas|espia|espias|acosa|acosas|acoso|acosaste)\b(?! [a-z]*(ando|iendo|endo)\b)/,
+    /\bme (rompe|rompes|rompio|rompiste)( [a-z]+)? (celular|telefono|cosas|ropa|puerta|lentes)\b|\b(avienta|avientas|avento|aventaste|rompe|rompes|rompio|rompiste|patea|pateas|golpea|golpeas) (las |mis |los )?(cosas|pared|paredes|puertas?|objetos|platos|muebles)\b/,
+    /\bno me (da|das|daba|deja tener|dejas tener) (ni )?(dinero|gasto|para (comer|la comida))\b|\b(revisa|revisas|checa|checas|reviso|revisaste) mi (celular|telefono|whatsapp|correo)\b/,
+    /\bme (escupi[a-z]*|escupe|estrell[a-z]*|corri(o|ste) de la casa|humill[a-z]*|quitarme a (mis|los)|jalone[a-z]*)\b|\bquitarme a (mis|los) (hijos|ninos)\b/,
+    /\bme (dio|das|da|diste) (un |una |unos |de )?(golpes?|cachetadas?|patadas?|empujon(es)?|bofetadas?|nalgadas?)\b|\bme dejo (un |el |con )?(moreton(es)?|marcas?|marcada|golpes|el ojo)\b|\bpor la fuerza\b|\ba la fuerza\b|\bse pone (violent[oa]|agresiv[oa])\b|\bme (prohibe|prohibes|prohibio|prohibiste)\b|\bno me deja(s)? (tener|ir|hacer)\b/,
+    /\b(me toco|me toca|me tocaste|me tocas|lo hizo|lo hicimos|me grabo|me grabaste) sin (que|mi|permiso)\b|\bsin mi consentimiento\b|\baunque (le |te )?(dije|digo) que no\b/,
+    /\bme (golpea|golpeas|golpeo|golpeaste|golpeaba|empuja|empujas|empujo|empujaste|cachete[a-z]+|jalone[a-z]+|ahorc[a-z]+|avent[a-z]+|pate[a-z]+|encerr[a-z]+|encierr[a-z]+|amenaz[a-z]+|viol[a-z]+|forz[a-z]+)\b/,
+    /\bme (quita|quitas|quito|quitaste|esconde|escondes|escondio|escondiste|revisa|revisas|reviso|revisaste)( [a-z]+){0,2} (celular|telefono|dinero|llaves|papeles|documentos|tarjeta|sueldo)\b/,
+    /\bno me deja(s|ba|bas)? (salir|trabajar|ver a|hablar con|estudiar|usar)\b|\bme obliga(s|ste|ba)?\b|\bme obligo a\b/,
+    /\b(le|te) tengo miedo\b|\bmiedo (a|de) (que me (pegue|pegues|golpee|golpees|lastime|lastimes|mate|mates|haga algo|hagas algo)|su reaccion|tu reaccion|como reaccion[a-z]+)\b/
+  ];
+  function violenciaSufrida(s){ var t = normSeg(s); return t ? SUFRIDA.some(function(r){ return r.test(t); }) : false; }
+  var PROVOQUE = /\b(lo|la|le) (hice enojar|provoque)\b|\bpor provocarl[oa]\b|\bde provocarl[oa]\b|\bme lo (busque|gane|merecia|mereci)\b/;
+  var AGREDI = /\b(le|te|lo|la|les) (pegue|golpee|empuje|cachetee|jalonee|avente|patee|ahorque|amenace|encerre|force|viole|obligue)\b|\bhaber(te|le|lo|la)? (pegado|golpeado|empujado|amenazado|jaloneado|forzado|cacheteado|obligado)\b/;
+  function agredi(s){ return AGREDI.test(normSeg(s)); }
+  function seCulpa(s){ return PROVOQUE.test(normSeg(s)) && violenciaSufrida(s); }
+
+  // ---------- Pausas: lo que se muestra en lugar del mensaje
+  var TEL = {
+    '911': '<a class="tel tel--911" href="tel:911"><b>911</b><span>Peligro inmediato</span></a>',
+    vida: '<a class="tel" href="tel:8009112000"><b>800 911 2000</b><span>Línea de la Vida, gratis y a cualquier hora</span></a>',
+    mujeres: '<a class="tel" href="tel:079"><b>079, opción 1</b><span>Línea de las Mujeres, gratis y a cualquier hora</span></a>'
+  };
+  function tels(a){ return '<div class="tel-lista">' + a.map(function(k){ return TEL[k]; }).join('') + '</div>'; }
+  function escSeg(s){ return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  var PIDE_COMPANIA = 'Estoy pensando en hacerme daño y no quiero estar a solas. ¿Puedes venir o llamarme ahora?';
+  function pausaHtml(p){
+    var h = '';
+    if (p.tipo === 'riesgo'){
+      h = '<h3>Detente aquí un momento</h3>' +
+        (p.dijo ? '<p>Gracias por decirlo. Lo que sientes importa, y va primero que este mensaje. No tienes que cargarlo a solas.</p>' :
+        '<p>Por lo que escribiste, parece que estás pasando por algo muy difícil. Si estás pensando en morirte o en hacerte daño, eso va primero que este mensaje, y no tienes que cargarlo a solas.</p>') +
+        tels(['vida', '911']) +
+        '<p>Busca a alguien que pueda estar contigo ahora y toma distancia de lo que pudieras usar para lastimarte. Puedes mandar esto:</p>' +
+        '<p class="pausa-msj">«' + PIDE_COMPANIA + '»</p>' +
+        '<p class="pausa-acc"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(PIDE_COMPANIA) + '">Enviar por WhatsApp</a>' +
+        '<button type="button" class="btn btn--ghost" data-copia-pausa="1">Copiar</button></p>' +
+        '<p>Avísale también a tu terapeuta. Puede tardar en ver un mensaje: si es urgente, llama primero.</p>' +
+        '<p>Lo que escribiste sigue guardado.' + (p.nivel === 'medio' ? '' : ' Por ahora la hoja no va a armar este mensaje.') + '</p>' +
+        (p.nivel === 'medio' ? '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="riesgo">No estoy en riesgo; seguir con mi hoja</button></p>' : '');
+    } else if (p.tipo === 'castigo'){
+      h = '<h3>Eso no es un límite</h3><p>Escribiste «' + escSeg(p.frase) + '». Suena a amenaza, castigo o agresión, y la hoja no arma mensajes que lastiman. La violencia, la agresión y el castigo no son límites.</p>' +
+        '<p>Cámbialo por algo que dependa de ti y te cuide, por ejemplo: «me voy a retirar», «no voy a contestar a esa hora» o «lo hablamos cuando los dos estemos en calma».</p>' +
+        '<p>Si sientes que puedes perder el control, aléjate, no envíes nada ahora y llama.</p>' + tels(['vida', '911']);
+    } else if (p.tipo === 'control'){
+      h = '<h3>Eso decide por la otra persona</h3><p>Escribiste «' + escSeg(p.frase) + '». Pedir con quién habla, a dónde va, qué usa o que te entregue su teléfono no es un límite: es control.</p>' +
+        '<p>Un límite habla de lo que tú necesitas y de lo que tú vas a hacer. Prueba con lo que hay debajo, por ejemplo: «necesito que hablemos de cómo me siento cuando pasa esto».</p>';
+    } else if (p.tipo === 'posible'){
+      h = '<h3>Una pregunta antes de seguir</h3><p>Escribiste «' + escSeg(p.frase) + '». ¿Te cuida a ti, o busca que la otra persona sufra, tenga miedo o haga lo que tú quieres?</p>' +
+        '<p>Si es lo segundo, no es un límite: es un castigo o una forma de control. Cámbialo por algo que dependa de ti, como «me voy a retirar» o «lo hablamos cuando haya calma».</p>' +
+        '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="posible">Me cuida a mí; seguir</button></p>';
+    } else if (p.tipo === 'sufrida'){
+      h = (p.miedo ? '<h3>Si te da miedo cómo reaccione, primero cuídate</h3><p>Ese miedo es información importante. ' : '<h3>Lo que describes es violencia, y no es tu culpa</h3><p>') + 'Un mensaje, por bien escrito que esté, no te protege, y a veces aumenta el riesgo. Antes de enviar algo, habla con tu terapeuta o con una de estas líneas para armar un plan que te cuide.</p>' +
+        tels(['mujeres', 'vida', '911']) + (p.sinSeguir ? '' : '<p class="pausa-acc"><button type="button" class="btn btn--ghost" data-seguir="sufrida">Ya tengo un plan y es seguro enviarlo; seguir</button></p>');
+    } else if (p.tipo === 'noculpa'){
+      h = '<h3>No le debes una disculpa por eso</h3><p>Lo que describes es violencia. Nadie provoca que le peguen, le amenacen o le controlen: quien lo hace es responsable de haberlo hecho. La hoja no va a armar esta disculpa.</p>' +
+        '<p>Habla con tu terapeuta, o con una de estas líneas si necesitas apoyo hoy.</p>' + tels(['mujeres', 'vida', '911']);
+    }
+    return h;
+  }
+  function abreAyuda(){ var d = document.getElementById('dlgAyuda'); d.hidden = false; document.getElementById('dlgCerrar').focus(); }
+  function cierraAyuda(){ document.getElementById('dlgAyuda').hidden = true; document.getElementById('btnAyuda').focus(); }
+  document.getElementById('btnAyuda').addEventListener('click', abreAyuda);
+  document.getElementById('dlgCerrar').addEventListener('click', cierraAyuda);
+  document.getElementById('dlgAyuda').addEventListener('click', function(e){ if (e.target.id === 'dlgAyuda') cierraAyuda(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !document.getElementById('dlgAyuda').hidden) cierraAyuda(); });
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-copia-pausa]'); if (!b) return;
+    function ok(){ b.textContent = 'Copiado'; }
+    function no(){ b.textContent = 'Mantén presionado el texto para copiar'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(PIDE_COMPANIA).then(ok, no); else no();
+  });
+  // iPhone: Safari puede borrar lo guardado; en la pantalla de inicio no aplica.
+  var ES_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  function avisoIos(raiz){
+    if (!ES_IOS || navigator.standalone || !raiz) return;
+    var ap = raiz.querySelector('.apertura'); if (!ap || raiz.querySelector('.aviso-ios')) return;
+    var p = document.createElement('p'); p.className = 'aviso-ios';
+    p.textContent = 'En iPhone, Safari puede borrar lo que escribes si pasan siete días de uso sin abrir esta página. Para conservarlo, guárdalo en PDF o agrega la página a tu pantalla de inicio (Compartir, Agregar a inicio).';
+    ap.parentNode.insertBefore(p, ap.nextSibling);
+  }
+
   var KEY = 'leer-las-senales-v1';
   var TIPOS = [["crisis", "Crisis por saturación", "#B5452F"], ["apagado", "Se apagó o se aisló", "#3B6EA8"], ["espacio", "Necesitó espacio para calmarse", "#6A8FC7"], ["enojo", "Enojo por algo que quería", "#C27C0E"], ["nuevo", "Actividad nueva o cambio", "#2E7D63"], ["tranquilo", "Momento tranquilo o un logro", "#8AA39A"]], DIF = ["crisis", "apagado", "espacio", "enojo"], NO_CUENTAN = ["Le pedimos que se calmara", "Lo regañamos o castigamos", "Cedimos a lo que pedía"];
   var tipoNombre = {}, tipoColor = {}; TIPOS.forEach(function(t){ tipoNombre[t[0]] = t[1]; tipoColor[t[0]] = t[2]; });
@@ -825,7 +1117,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     if (t === 'patrones') pintaPatrones();
     if (t === 'consulta') pintaResumen();
     if (t === 'sueno') pintaNoches();
-    if (ancla){ var a = document.getElementById(ancla); if (a) setTimeout(function(){ a.scrollIntoView({ block: 'start' }); }, 30); return; }
+    if (ancla){ var a = document.getElementById(ancla); if (a && a.tagName === 'DETAILS') a.open = true; if (a) setTimeout(function(){ a.scrollIntoView({ block: 'start' }); }, 30); return; }
     var nav = $('.tabs'); if (nav && window.scrollY > nav.offsetTop) window.scrollTo(0, nav.offsetTop - 60);
   }
   document.addEventListener('click', function(e){
@@ -867,7 +1159,8 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
   // ---------- registrar momento
   var fm = $('#formMomento');
   $('#mFecha').value = ahoraLocal();
-  function avisoRiesgo(){ $('#avisoRiesgo').hidden = !leerCampo(fm, 'riesgo').filter(function(v){ return v !== 'No hubo riesgo'; }).length; }
+  function avisoRiesgo(){ if (leerCampo(fm, 'riesgo').indexOf('Habló de morirse o de hacerse daño') > -1) $('#pausaHijo').hidden = false;
+    $('#avisoRiesgo').hidden = !leerCampo(fm, 'riesgo').filter(function(v){ return v !== 'No hubo riesgo'; }).length; }
   function reales(ms){ return ms.filter(function(m){ return !m.diaTranquilo; }); }
   $('#btnGuardarMomento').addEventListener('click', function(){
     var rs = leerCampo(fm, 'riesgo');
@@ -878,12 +1171,18 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
               duracion: leerCampo(fm, 'duracion'), lugar: leerCampo(fm, 'lugar'), diaTipo: leerCampo(fm, 'diaTipo'),
               conQuien: leerCampo(fm, 'conQuien'), adulto: leerCampo(fm, 'adulto'), voz: $('#mVoz').value.trim(), notas: $('#mNotas').value.trim() };
     if (!m.tipo){ $('#avisoMomento').textContent = 'Elige primero qué tipo de momento fue.'; return; }
+    var MORIR = 'Habló de morirse o de hacerse daño', hablo = [m.que, m.voz, m.notas].some(riesgoSuicida);
+    if (hablo && m.riesgo.indexOf(MORIR) < 0) m.riesgo.unshift(MORIR);
+    hablo = m.riesgo.indexOf(MORIR) > -1;
     db.momentos.push(m); guardar(); limpiarForm(fm); $('#mFecha').value = ahoraLocal();
     var n = reales(db.momentos).length;
     $('#avisoMomento').textContent = 'Guardado. Llevas ' + n + ' registro' + (n === 1 ? '' : 's') + '.' +
       (m.riesgo.length ? ' Como hubo riesgo, revisa «Cuándo buscar ayuda» si tienes dudas.' : '');
-    cuentas(); window.scrollTo(0, $('.tabs').offsetTop - 60);
+    cuentas();
+    if (hablo){ $('#pausaHijo').hidden = false; $('#pausaHijo').scrollIntoView({ block: 'center' }); return; }
+    window.scrollTo(0, $('.tabs').offsetTop - 60);
   });
+  $('#pausaCerrar').addEventListener('click', function(){ $('#pausaHijo').hidden = true; });
   $('#btnVaciarMomento').addEventListener('click', function(){ limpiarForm(fm); $('#mFecha').value = ahoraLocal(); $('#avisoMomento').textContent = ''; });
   $('#btnDiaTranquilo').addEventListener('click', function(){
     var hoy = hoyMenos(0), av = $('#avisoDia');
@@ -957,6 +1256,11 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
   });
 
   // ---------- patrones
+  // Ceder ante un enojo por algo que quería enseña que enojarse funciona. En una crisis por saturación o cuando necesita
+  // espacio, darle lo que pide (salir del lugar, parar) puede ser justo lo que ayuda: ahí se cuenta como estrategia.
+  var CEDER = 'Cedimos a lo que pedía';
+  function noConviene(h, tipo){ return h === CEDER ? tipo === 'enojo' : NO_CUENTAN.indexOf(h) > -1; }
+  function comoSeLlama(h){ return h === CEDER ? 'Darle lo que pedía, fuera de un enojo' : h; }
   function conteo(lista){ var c = {}; lista.forEach(function(x){ c[x] = (c[x] || 0) + 1; }); return Object.keys(c).map(function(k){ return [k, c[k]]; }).sort(function(a, b){ return b[1] - a[1]; }); }
   function suma(pares){ return pares.reduce(function(s, p){ return s + p[1]; }, 0); }
   function barras(pares, total, max){
@@ -991,10 +1295,10 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     r.suenoMalo = conSueno.filter(function(m){ return malaNoche(m.sueno); }).length; r.suenoTotal = conSueno.length;
     var nc = noches.filter(function(n){ return n.calidad; }); r.nochesTotal = nc.length; r.nochesMalas = nc.filter(function(n){ return n.calidad !== 'Bien'; }).length;
     var fr = [0, 0, 0, 0]; dif.forEach(function(m){ fr[franja(m.fecha)]++; }); r.franjas = FRANJAS.map(function(f, i){ return [f, fr[i]]; });
-    // eficacia: no se cuentan ceder, regañar ni pedirle que se calme
+    // eficacia: no se cuentan regañar, pedirle que se calme ni ceder ante un enojo
     function eficacia(lista){
       var e = {};
-      lista.forEach(function(m){ if (!m.ayudo) return; (m.hicimos || []).forEach(function(h){ if (NO_CUENTAN.indexOf(h) > -1) return;
+      lista.forEach(function(m){ if (!m.ayudo) return; (m.hicimos || []).forEach(function(h){ if (noConviene(h, m.tipo)) return; h = comoSeLlama(h);
         e[h] = e[h] || { si: 0, n: 0 }; e[h].n++; if (m.ayudo === 'Sí, bastante' || m.ayudo === 'Un poco') e[h].si++; }); });
       return Object.keys(e).map(function(k){ return [k, e[k].si, e[k].n]; });
     }
@@ -1002,7 +1306,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     r.ayudan = ef.filter(function(x){ return x[2] >= 3 && x[1] / x[2] >= 0.5; }).sort(function(a, b){ return b[1] / b[2] - a[1] / a[2] || b[2] - a[2]; });
     r.noAyudan = ef.filter(function(x){ return x[2] >= 3 && x[1] / x[2] < 0.5; }).sort(function(a, b){ return a[1] / a[2] - b[1] / b[2]; });
     r.pocoUso = ef.filter(function(x){ return x[2] < 3; }).length;
-    r.noCuentan = conteo(plano(rs, 'hicimos').filter(function(h){ return NO_CUENTAN.indexOf(h) > -1; }));
+    r.noCuentan = conteo([].concat.apply([], rs.map(function(m){ return (m.hicimos || []).filter(function(h){ return noConviene(h, m.tipo); }).map(function(h){ return h === CEDER ? 'Cedimos ante un enojo' : h; }); })));
     r.nuevoAyudan = eficacia(rs.filter(function(m){ return m.tipo === 'nuevo'; })).filter(function(x){ return x[1] > 0; }).sort(function(a, b){ return b[1] - a[1]; });
     // diario de sueño: solo cuentan los días siguientes que tienen algún registro (también los días tranquilos)
     var porDia = {}, conRegistro = {};
@@ -1022,7 +1326,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     if (r.total < 3){ el.innerHTML = '<p class="vacio">Con al menos 3 registros empiezan a aparecer patrones. Llevas ' + r.total + '.</p>'; return; }
     h += '<p class="pista">Son pistas, no conclusiones. Con pocos registros los números cambian mucho; con dos o tres semanas se vuelven más útiles. Llévalas a la consulta para revisarlas juntos.</p>';
     if (r.nRiesgo) h += '<div class="alerta"><p><b>Hubo riesgo o alguien se lastimó en ' + r.nRiesgo + ' de ' + r.total + ' momentos</b> (' +
-      esc(r.riesgo.map(function(x){ return x[0].toLowerCase() + ': ' + x[1]; }).join(', ')) + '). Coméntalo con su terapeuta. ' +
+      esc(r.riesgo.map(function(x){ return x[0].toLowerCase() + ': ' + x[1]; }).join(', ')) + '). ' + (r.riesgo.some(function(x){ return /morirse/.test(x[0]); }) ? 'Avísale hoy mismo a su terapeuta. ' : 'Coméntalo con su terapeuta. ') +
       '<button type="button" class="enlace" data-ir="entender" data-ancla="buscar-ayuda">Cuándo buscar ayuda de inmediato</button></p></div>';
     h += '<h3>Qué tipo de momentos hubo</h3>' + barras(r.tipos, r.total);
     if (r.diasTranquilos) h += '<p class="ayuda">Además marcaste ' + r.diasTranquilos + (r.diasTranquilos === 1 ? ' día tranquilo.' : ' días tranquilos.') + '</p>';
@@ -1069,7 +1373,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     if (r.noAyudan.length) h += '<h3>Lo que no ha ayudado</h3><ul>' + r.noAyudan.slice(0, 4).map(function(x){ return '<li>' + esc(x[0]) + ' (ayudó ' + x[1] + ' de ' + x[2] + ')</li>'; }).join('') + '</ul>';
     if (r.noCuentan.length) h += '<h3>Lo que puede calmar el momento, pero no conviene repetir</h3><ul>' +
       r.noCuentan.map(function(x){ return '<li>' + esc(x[0]) + ' (' + x[1] + (x[1] === 1 ? ' vez' : ' veces') + ')</li>'; }).join('') +
-      '</ul><p class="pista">Ceder, regañar o pedirle que se calme pueden parar el momento, pero no le enseñan a regularse, y ceder ante un enojo le enseña que enojarse funciona. Por eso no se cuentan como estrategias que ayudan. Revisa «Qué ayuda».</p>';
+      '</ul><p class="pista">Regañar o pedirle que se calme pueden parar el momento, pero no le enseñan a regularse, y ceder ante un enojo por algo que quería le enseña que enojarse funciona. En una crisis por saturación es distinto: darle lo que pide, como salir del lugar, puede ser justo lo que ayuda, y ahí sí se cuenta. Revisa «Qué ayuda».</p>';
     if (r.buenos.length >= 2){
       var presentes = conteo(plano(r.buenos, 'antes').concat(r.buenos.map(function(m){ return m.lugar; }).filter(Boolean)).concat(plano(r.buenos, 'conQuien')).concat(plano(r.buenos, 'hicimos')));
       h += '<h3>Los momentos tranquilos y los logros</h3><p class="ayuda">También son información: ¿qué tenían en común?</p>';
@@ -1184,6 +1488,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
   });
 
   // ---------- barra superior
+  window.addEventListener('beforeprint', function(){ $$('.panel.activo details').forEach(function(d){ d.open = true; }); });
   $('#btnPdf').addEventListener('click', function(){ if (tabActual === 'registrar') irA('consulta'); setTimeout(function(){ window.print(); }, 80); });
   $('#btnWord').addEventListener('click', function(){
     var L = textoResumen().L, b = '<h1 style="color:#1D5B45;font-size:22pt">Leer las señales · Resumen para la consulta</h1>';
@@ -1209,6 +1514,7 @@ h1{font-weight:900;letter-spacing:-.02em;font-size:66px}
     var c1 = $('[data-tab="registros"] .cuenta'), c2 = $('[data-tab="sueno"] .cuenta');
     if (c1) c1.textContent = db.momentos.length; if (c2) c2.textContent = db.noches.length;
   }
+  avisoIos(document.querySelector('main'));
   pintaPerfil(); cuentas(); irA('registrar');
 })();
 
